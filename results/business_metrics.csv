@@ -1,0 +1,2 @@
+Model,Total_Sessions,Total_Purchases,Targeted_Sessions,Identified_Purchases,Targeted_Percentage,Baseline_Conversion,Targeted_Conversion,Conversion_Lift
+Random Forest,3662,572,985,314,0.2689787001638449,0.156198798470781,0.3187817258883249,2.040871818536793
